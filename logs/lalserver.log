@@ -1,0 +1,182 @@
+2026/02/21 01:15:50.536596 [22;36m INFO [0minitial log succ. - config.go:249
+2026/02/21 01:15:50.536596 [22;36m INFO [0m
+    __    ___    __
+   / /   /   |  / /
+  / /   / /| | / /
+ / /___/ ___ |/ /___
+/_____/_/  |_/_____/
+ - config.go:252
+2026/02/21 01:15:50.537132 [22;33m WARN [0mconfig version invalid. conf version of lalserver=v0.4.1, conf version of config file= - config.go:262
+2026/02/21 01:15:50.537132 [22;33m WARN [0mconfig some fields do not exist which have been set to the zero value. fields=[conf_version rtmp.rtmps_enable rtmp.rtmps_addr rtmp.rtmps_cert_file rtmp.rtmps_key_file rtmp.gop_num rtmp.single_gop_max_frame_num rtmp.merge_write_size in_session.add_dummy_audio_enable in_session.add_dummy_audio_wait_audio_ms httpflv.enable httpflv.enable_https httpflv.url_pattern httpflv.gop_num httpflv.single_gop_max_frame_num hls.enable hls.enable_https hls.url_pattern hls.use_memory_as_disk_flag hls.out_path hls.fragment_duration_ms hls.fragment_num hls.delete_threshold hls.cleanup_mode hls.sub_session_timeout_ms hls.sub_session_hash_key httpts.enable httpts.enable_https httpts.url_pattern httpts.gop_num httpts.single_gop_max_frame_num rtsp.enable rtsp.addr rtsp.rtsps_enable rtsp.rtsps_addr rtsp.rtsps_cert_file rtsp.rtsps_key_file rtsp.out_wait_key_frame_flag rtsp.ws_rtsp_enable rtsp.ws_rtsp_addr rtsp.auth_enable rtsp.auth_method rtsp.username rtsp.password record.enable_flv record.flv_out_path record.enable_mpegts record.mpegts_out_path relay_push.enable relay_push.addr_list static_relay_pull.enable static_relay_pull.addr http_api.enable http_api.addr server_id http_notify.enable http_notify.update_interval_sec http_notify.on_server_start http_notify.on_update http_notify.on_pub_start http_notify.on_pub_stop http_notify.on_sub_start http_notify.on_sub_stop http_notify.on_relay_pull_start http_notify.on_relay_pull_stop http_notify.on_rtmp_connect http_notify.on_hls_make_ts simple_auth.key simple_auth.dangerous_lal_secret simple_auth.pub_rtmp_enable simple_auth.sub_rtmp_enable simple_auth.sub_httpflv_enable simple_auth.sub_httpts_enable simple_auth.pub_rtsp_enable simple_auth.sub_rtsp_enable simple_auth.hls_m3u8_enable pprof.enable pprof.addr debug.log_group_interval_sec debug.log_group_max_group_num debug.log_group_max_sub_num_per_group] - config.go:278
+2026/02/21 01:15:50.537658 [22;33m WARN [0mconfig some log fields do not exist which have been set to default value. log.level=LevelDebug, log.filename=./logs/lalserver.log, log.is_to_stdout=true, log.is_rotate_daily=true, log.short_file_flag=true, log.timestamp_flag=true, log.timestamp_with_ms_flag=true, log.level_flag=true, log.assert_behavior=AssertError - config.go:283
+2026/02/21 01:15:50.537658 [22;36m INFO [0mload conf succ. raw content={ "rtmp": { "enable": true, "addr": ":1935" } } parsed=&{ConfVersion: RtmpConfig:{Enable:true Addr::1935 RtmpsEnable:false RtmpsAddr: RtmpsCertFile: RtmpsKeyFile: GopNum:0 SingleGopMaxFrameNum:0 MergeWriteSize:0} InSessionConfig:{AddDummyAudioEnable:false AddDummyAudioWaitAudioMs:0} DefaultHttpConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:}} HttpflvConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} GopNum:0 SingleGopMaxFrameNum:0} HlsConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} UseMemoryAsDiskFlag:false MuxerConfig:{OutPath: FragmentDurationMs:0 FragmentNum:0 DeleteThreshold:0 CleanupMode:0} SubSessionTimeoutMs:0 SubSessionHashKey:} HttptsConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} GopNum:0 SingleGopMaxFrameNum:0} RtspConfig:{Enable:false Addr: RtspsEnable:false RtspsAddr: RtspsCertFile: RtspsKeyFile: OutWaitKeyFrameFlag:false WsRtspEnable:false WsRtspAddr: ServerAuthConfig:{AuthEnable:false AuthMethod:0 UserName: PassWord:}} RecordConfig:{EnableFlv:false FlvOutPath: EnableMpegts:false MpegtsOutPath:} RelayPushConfig:{Enable:false AddrList:[]} StaticRelayPullConfig:{Enable:false Addr:} HttpApiConfig:{Enable:false Addr:} ServerId: HttpNotifyConfig:{Enable:false UpdateIntervalSec:0 OnServerStart: OnUpdate: OnPubStart: OnPubStop: OnSubStart: OnSubStop: OnRelayPullStart: OnRelayPullStop: OnRtmpConnect: OnHlsMakeTs:} SimpleAuthConfig:{Key: DangerousLalSecret: PubRtmpEnable:false SubRtmpEnable:false SubHttpflvEnable:false SubHttptsEnable:false PubRtspEnable:false SubRtspEnable:false HlsM3u8Enable:false} PprofConfig:{Enable:false Addr:} LogConfig:{Level:1 Filename:./logs/lalserver.log IsToStdout:true IsRotateDaily:true IsRotateHourly:false ShortFileFlag:true TimestampFlag:true TimestampWithMsFlag:true LevelFlag:true AssertBehavior:1 HookBackendOutFn:<nil>} DebugConfig:{LogGroupIntervalSec:0 LogGroupMaxGroupNum:0 LogGroupMaxSubNumPerGroup:0}} - config.go:346
+2026/02/21 01:15:50.538175 [22;36m INFO [0m     start: 2026-02-21 01:15:50.533 - base.go:35
+2026/02/21 01:15:50.538175 [22;36m INFO [0m        wd: C:\repos\streaming-server - base.go:36
+2026/02/21 01:15:50.538175 [22;36m INFO [0m      args: C:\Users\himan\AppData\Local\Temp\go-build1806750688\b001\exe\main.exe - base.go:37
+2026/02/21 01:15:50.538175 [22;36m INFO [0m   bininfo: GitTag=unknown. GitCommitLog=unknown. GitStatus=unknown. BuildTime=unknown. GoVersion=unknown. runtime=windows/amd64. - base.go:38
+2026/02/21 01:15:50.538706 [22;36m INFO [0m   version: lal v0.37.4 (github.com/q191201771/lal) - base.go:39
+2026/02/21 01:15:50.538706 [22;36m INFO [0m    github: https://github.com/q191201771/lal - base.go:40
+2026/02/21 01:15:50.538706 [22;36m INFO [0m       doc: https://pengrl.com/lal - base.go:41
+2026/02/21 01:15:50.539237 [22;36m INFO [0mstart rtmp server listen. addr=:1935 - server.go:56
+2026/02/21 01:16:12.916573 [22;36m INFO [0minitial log succ. - config.go:249
+2026/02/21 01:16:12.916573 [22;36m INFO [0m
+    __    ___    __
+   / /   /   |  / /
+  / /   / /| | / /
+ / /___/ ___ |/ /___
+/_____/_/  |_/_____/
+ - config.go:252
+2026/02/21 01:16:12.917108 [22;33m WARN [0mconfig version invalid. conf version of lalserver=v0.4.1, conf version of config file= - config.go:262
+2026/02/21 01:16:12.917108 [22;33m WARN [0mconfig some fields do not exist which have been set to the zero value. fields=[conf_version rtmp.rtmps_enable rtmp.rtmps_addr rtmp.rtmps_cert_file rtmp.rtmps_key_file rtmp.gop_num rtmp.single_gop_max_frame_num rtmp.merge_write_size in_session.add_dummy_audio_enable in_session.add_dummy_audio_wait_audio_ms httpflv.enable httpflv.enable_https httpflv.url_pattern httpflv.gop_num httpflv.single_gop_max_frame_num hls.enable hls.enable_https hls.url_pattern hls.use_memory_as_disk_flag hls.out_path hls.fragment_duration_ms hls.fragment_num hls.delete_threshold hls.cleanup_mode hls.sub_session_timeout_ms hls.sub_session_hash_key httpts.enable httpts.enable_https httpts.url_pattern httpts.gop_num httpts.single_gop_max_frame_num rtsp.enable rtsp.addr rtsp.rtsps_enable rtsp.rtsps_addr rtsp.rtsps_cert_file rtsp.rtsps_key_file rtsp.out_wait_key_frame_flag rtsp.ws_rtsp_enable rtsp.ws_rtsp_addr rtsp.auth_enable rtsp.auth_method rtsp.username rtsp.password record.enable_flv record.flv_out_path record.enable_mpegts record.mpegts_out_path relay_push.enable relay_push.addr_list static_relay_pull.enable static_relay_pull.addr http_api.enable http_api.addr server_id http_notify.enable http_notify.update_interval_sec http_notify.on_server_start http_notify.on_update http_notify.on_pub_start http_notify.on_pub_stop http_notify.on_sub_start http_notify.on_sub_stop http_notify.on_relay_pull_start http_notify.on_relay_pull_stop http_notify.on_rtmp_connect http_notify.on_hls_make_ts simple_auth.key simple_auth.dangerous_lal_secret simple_auth.pub_rtmp_enable simple_auth.sub_rtmp_enable simple_auth.sub_httpflv_enable simple_auth.sub_httpts_enable simple_auth.pub_rtsp_enable simple_auth.sub_rtsp_enable simple_auth.hls_m3u8_enable pprof.enable pprof.addr debug.log_group_interval_sec debug.log_group_max_group_num debug.log_group_max_sub_num_per_group] - config.go:278
+2026/02/21 01:16:12.917637 [22;33m WARN [0mconfig some log fields do not exist which have been set to default value. log.level=LevelDebug, log.filename=./logs/lalserver.log, log.is_to_stdout=true, log.is_rotate_daily=true, log.short_file_flag=true, log.timestamp_flag=true, log.timestamp_with_ms_flag=true, log.level_flag=true, log.assert_behavior=AssertError - config.go:283
+2026/02/21 01:16:12.917637 [22;36m INFO [0mload conf succ. raw content={ "rtmp": { "enable": true, "addr": ":1935" } } parsed=&{ConfVersion: RtmpConfig:{Enable:true Addr::1935 RtmpsEnable:false RtmpsAddr: RtmpsCertFile: RtmpsKeyFile: GopNum:0 SingleGopMaxFrameNum:0 MergeWriteSize:0} InSessionConfig:{AddDummyAudioEnable:false AddDummyAudioWaitAudioMs:0} DefaultHttpConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:}} HttpflvConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} GopNum:0 SingleGopMaxFrameNum:0} HlsConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} UseMemoryAsDiskFlag:false MuxerConfig:{OutPath: FragmentDurationMs:0 FragmentNum:0 DeleteThreshold:0 CleanupMode:0} SubSessionTimeoutMs:0 SubSessionHashKey:} HttptsConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} GopNum:0 SingleGopMaxFrameNum:0} RtspConfig:{Enable:false Addr: RtspsEnable:false RtspsAddr: RtspsCertFile: RtspsKeyFile: OutWaitKeyFrameFlag:false WsRtspEnable:false WsRtspAddr: ServerAuthConfig:{AuthEnable:false AuthMethod:0 UserName: PassWord:}} RecordConfig:{EnableFlv:false FlvOutPath: EnableMpegts:false MpegtsOutPath:} RelayPushConfig:{Enable:false AddrList:[]} StaticRelayPullConfig:{Enable:false Addr:} HttpApiConfig:{Enable:false Addr:} ServerId: HttpNotifyConfig:{Enable:false UpdateIntervalSec:0 OnServerStart: OnUpdate: OnPubStart: OnPubStop: OnSubStart: OnSubStop: OnRelayPullStart: OnRelayPullStop: OnRtmpConnect: OnHlsMakeTs:} SimpleAuthConfig:{Key: DangerousLalSecret: PubRtmpEnable:false SubRtmpEnable:false SubHttpflvEnable:false SubHttptsEnable:false PubRtspEnable:false SubRtspEnable:false HlsM3u8Enable:false} PprofConfig:{Enable:false Addr:} LogConfig:{Level:1 Filename:./logs/lalserver.log IsToStdout:true IsRotateDaily:true IsRotateHourly:false ShortFileFlag:true TimestampFlag:true TimestampWithMsFlag:true LevelFlag:true AssertBehavior:1 HookBackendOutFn:<nil>} DebugConfig:{LogGroupIntervalSec:0 LogGroupMaxGroupNum:0 LogGroupMaxSubNumPerGroup:0}} - config.go:346
+2026/02/21 01:16:12.918183 [22;36m INFO [0m     start: 2026-02-21 01:16:12.915 - base.go:35
+2026/02/21 01:16:12.918183 [22;36m INFO [0m        wd: C:\repos\streaming-server - base.go:36
+2026/02/21 01:16:12.918183 [22;36m INFO [0m      args: C:\Users\himan\AppData\Local\go-build\1d\1d437e459ef130157d91b00fdc85944db40e68bbca2f19fc40fb4fb587033619-d\main.exe - base.go:37
+2026/02/21 01:16:12.918183 [22;36m INFO [0m   bininfo: GitTag=unknown. GitCommitLog=unknown. GitStatus=unknown. BuildTime=unknown. GoVersion=unknown. runtime=windows/amd64. - base.go:38
+2026/02/21 01:16:12.918183 [22;36m INFO [0m   version: lal v0.37.4 (github.com/q191201771/lal) - base.go:39
+2026/02/21 01:16:12.918183 [22;36m INFO [0m    github: https://github.com/q191201771/lal - base.go:40
+2026/02/21 01:16:12.918714 [22;36m INFO [0m       doc: https://pengrl.com/lal - base.go:41
+2026/02/21 01:16:12.918714 [22;36m INFO [0mstart rtmp server listen. addr=:1935 - server.go:56
+2026/02/21 01:16:38.548046 [22;36m INFO [0minitial log succ. - config.go:249
+2026/02/21 01:16:38.548567 [22;36m INFO [0m
+    __    ___    __
+   / /   /   |  / /
+  / /   / /| | / /
+ / /___/ ___ |/ /___
+/_____/_/  |_/_____/
+ - config.go:252
+2026/02/21 01:16:38.548567 [22;33m WARN [0mconfig version invalid. conf version of lalserver=v0.4.1, conf version of config file= - config.go:262
+2026/02/21 01:16:38.549083 [22;33m WARN [0mconfig some fields do not exist which have been set to the zero value. fields=[conf_version rtmp.rtmps_enable rtmp.rtmps_addr rtmp.rtmps_cert_file rtmp.rtmps_key_file rtmp.gop_num rtmp.single_gop_max_frame_num rtmp.merge_write_size in_session.add_dummy_audio_enable in_session.add_dummy_audio_wait_audio_ms httpflv.enable httpflv.enable_https httpflv.url_pattern httpflv.gop_num httpflv.single_gop_max_frame_num hls.enable hls.enable_https hls.url_pattern hls.use_memory_as_disk_flag hls.out_path hls.fragment_duration_ms hls.fragment_num hls.delete_threshold hls.cleanup_mode hls.sub_session_timeout_ms hls.sub_session_hash_key httpts.enable httpts.enable_https httpts.url_pattern httpts.gop_num httpts.single_gop_max_frame_num rtsp.enable rtsp.addr rtsp.rtsps_enable rtsp.rtsps_addr rtsp.rtsps_cert_file rtsp.rtsps_key_file rtsp.out_wait_key_frame_flag rtsp.ws_rtsp_enable rtsp.ws_rtsp_addr rtsp.auth_enable rtsp.auth_method rtsp.username rtsp.password record.enable_flv record.flv_out_path record.enable_mpegts record.mpegts_out_path relay_push.enable relay_push.addr_list static_relay_pull.enable static_relay_pull.addr http_api.enable http_api.addr server_id http_notify.enable http_notify.update_interval_sec http_notify.on_server_start http_notify.on_update http_notify.on_pub_start http_notify.on_pub_stop http_notify.on_sub_start http_notify.on_sub_stop http_notify.on_relay_pull_start http_notify.on_relay_pull_stop http_notify.on_rtmp_connect http_notify.on_hls_make_ts simple_auth.key simple_auth.dangerous_lal_secret simple_auth.pub_rtmp_enable simple_auth.sub_rtmp_enable simple_auth.sub_httpflv_enable simple_auth.sub_httpts_enable simple_auth.pub_rtsp_enable simple_auth.sub_rtsp_enable simple_auth.hls_m3u8_enable pprof.enable pprof.addr debug.log_group_interval_sec debug.log_group_max_group_num debug.log_group_max_sub_num_per_group] - config.go:278
+2026/02/21 01:16:38.549083 [22;33m WARN [0mconfig some log fields do not exist which have been set to default value. log.level=LevelDebug, log.filename=./logs/lalserver.log, log.is_to_stdout=true, log.is_rotate_daily=true, log.short_file_flag=true, log.timestamp_flag=true, log.timestamp_with_ms_flag=true, log.level_flag=true, log.assert_behavior=AssertError - config.go:283
+2026/02/21 01:16:38.549083 [22;36m INFO [0mload conf succ. raw content={ "rtmp": { "enable": true, "addr": ":1935" } } parsed=&{ConfVersion: RtmpConfig:{Enable:true Addr::1935 RtmpsEnable:false RtmpsAddr: RtmpsCertFile: RtmpsKeyFile: GopNum:0 SingleGopMaxFrameNum:0 MergeWriteSize:0} InSessionConfig:{AddDummyAudioEnable:false AddDummyAudioWaitAudioMs:0} DefaultHttpConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:}} HttpflvConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} GopNum:0 SingleGopMaxFrameNum:0} HlsConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} UseMemoryAsDiskFlag:false MuxerConfig:{OutPath: FragmentDurationMs:0 FragmentNum:0 DeleteThreshold:0 CleanupMode:0} SubSessionTimeoutMs:0 SubSessionHashKey:} HttptsConfig:{CommonHttpServerConfig:{CommonHttpAddrConfig:{HttpListenAddr: HttpsListenAddr: HttpsCertFile: HttpsKeyFile:} Enable:false EnableHttps:false UrlPattern:} GopNum:0 SingleGopMaxFrameNum:0} RtspConfig:{Enable:false Addr: RtspsEnable:false RtspsAddr: RtspsCertFile: RtspsKeyFile: OutWaitKeyFrameFlag:false WsRtspEnable:false WsRtspAddr: ServerAuthConfig:{AuthEnable:false AuthMethod:0 UserName: PassWord:}} RecordConfig:{EnableFlv:false FlvOutPath: EnableMpegts:false MpegtsOutPath:} RelayPushConfig:{Enable:false AddrList:[]} StaticRelayPullConfig:{Enable:false Addr:} HttpApiConfig:{Enable:false Addr:} ServerId: HttpNotifyConfig:{Enable:false UpdateIntervalSec:0 OnServerStart: OnUpdate: OnPubStart: OnPubStop: OnSubStart: OnSubStop: OnRelayPullStart: OnRelayPullStop: OnRtmpConnect: OnHlsMakeTs:} SimpleAuthConfig:{Key: DangerousLalSecret: PubRtmpEnable:false SubRtmpEnable:false SubHttpflvEnable:false SubHttptsEnable:false PubRtspEnable:false SubRtspEnable:false HlsM3u8Enable:false} PprofConfig:{Enable:false Addr:} LogConfig:{Level:1 Filename:./logs/lalserver.log IsToStdout:true IsRotateDaily:true IsRotateHourly:false ShortFileFlag:true TimestampFlag:true TimestampWithMsFlag:true LevelFlag:true AssertBehavior:1 HookBackendOutFn:<nil>} DebugConfig:{LogGroupIntervalSec:0 LogGroupMaxGroupNum:0 LogGroupMaxSubNumPerGroup:0}} - config.go:346
+2026/02/21 01:16:38.549613 [22;36m INFO [0m     start: 2026-02-21 01:16:38.547 - base.go:35
+2026/02/21 01:16:38.549613 [22;36m INFO [0m        wd: C:\repos\streaming-server - base.go:36
+2026/02/21 01:16:38.550137 [22;36m INFO [0m      args: C:\Users\himan\AppData\Local\go-build\1d\1d437e459ef130157d91b00fdc85944db40e68bbca2f19fc40fb4fb587033619-d\main.exe - base.go:37
+2026/02/21 01:16:38.550137 [22;36m INFO [0m   bininfo: GitTag=unknown. GitCommitLog=unknown. GitStatus=unknown. BuildTime=unknown. GoVersion=unknown. runtime=windows/amd64. - base.go:38
+2026/02/21 01:16:38.550137 [22;36m INFO [0m   version: lal v0.37.4 (github.com/q191201771/lal) - base.go:39
+2026/02/21 01:16:38.550137 [22;36m INFO [0m    github: https://github.com/q191201771/lal - base.go:40
+2026/02/21 01:16:38.550137 [22;36m INFO [0m       doc: https://pengrl.com/lal - base.go:41
+2026/02/21 01:16:38.550661 [22;36m INFO [0mstart rtmp server listen. addr=:1935 - server.go:56
+2026/02/21 01:18:20.977653 [22;36m INFO [0maccept a rtmp connection. remoteAddr=[::1]:60241 - server.go:95
+2026/02/21 01:18:20.977653 [22;34mDEBUG [0m[NAZACONN1] lifecycle new connection. net.Conn=0x2a7402382008, naza.Connection=0x2a740250c000 - connection.go:193
+2026/02/21 01:18:20.977653 [22;36m INFO [0m[RTMPPUBSUB1] lifecycle new rtmp ServerSession. session=0x2a7402520000, remote addr=[::1]:60241 - server_session.go:113
+2026/02/21 01:18:20.977653 [22;34mDEBUG [0mhandshake complex mode. - handshake.go:248
+2026/02/21 01:18:20.977653 [22;36m INFO [0m[RTMPPUBSUB1] < R Handshake C0+C1. - server_session.go:197
+2026/02/21 01:18:20.977653 [22;36m INFO [0m[RTMPPUBSUB1] > W Handshake S0+S1+S2. - server_session.go:199
+2026/02/21 01:18:20.977653 [22;36m INFO [0m[RTMPPUBSUB1] < R Handshake C2. - server_session.go:207
+2026/02/21 01:18:20.977653 [22;36m INFO [0m[RTMPPUBSUB1] < R connect('live'). tcUrl=rtmp://localhost:1935/live - server_session.go:413
+2026/02/21 01:18:20.979887 [22;36m INFO [0m[RTMPPUBSUB1] > W Window Acknowledgement Size 5000000. - server_session.go:417
+2026/02/21 01:18:20.979887 [22;36m INFO [0m[RTMPPUBSUB1] > W Set Peer Bandwidth. - server_session.go:422
+2026/02/21 01:18:20.979887 [22;36m INFO [0m[RTMPPUBSUB1] > W SetChunkSize 4096. - server_session.go:427
+2026/02/21 01:18:20.979887 [22;36m INFO [0m[RTMPPUBSUB1] > W _result('NetConnection.Connect.Success'). - server_session.go:432
+2026/02/21 01:18:20.980415 [22;34mDEBUG [0m[RTMPPUBSUB1] read command message, ignore it. cmd=releaseStream, header={Csid:3 MsgLen:44 MsgTypeId:20 MsgStreamId:0 TimestampAbs:0}, b=len(core)=128, rpos=25, wpos=44, hex=00000000  05 02 00 0f 6d 79 5f 66  69 72 73 74 5f 73 74 72  |....my_first_str|
+00000010  65 61 6d                                          |eam|
+ - server_session.go:366
+2026/02/21 01:18:20.980415 [22;34mDEBUG [0m[RTMPPUBSUB1] read command message, ignore it. cmd=FCPublish, header={Csid:3 MsgLen:40 MsgTypeId:20 MsgStreamId:0 TimestampAbs:0}, b=len(core)=128, rpos=21, wpos=40, hex=00000000  05 02 00 0f 6d 79 5f 66  69 72 73 74 5f 73 74 72  |....my_first_str|
+00000010  65 61 6d                                          |eam|
+ - server_session.go:366
+2026/02/21 01:18:20.980415 [22;36m INFO [0m[RTMPPUBSUB1] < R createStream(). - server_session.go:444
+2026/02/21 01:18:20.980415 [22;36m INFO [0m[RTMPPUBSUB1] > W _result(). - server_session.go:445
+2026/02/21 01:18:20.980941 [22;34mDEBUG [0m[RTMPPUBSUB1] pubType=live - server_session.go:474
+2026/02/21 01:18:20.980941 [22;36m INFO [0m[RTMPPUBSUB1] < R publish('my_first_stream') - server_session.go:475
+2026/02/21 01:18:20.980941 [22;36m INFO [0m[RTMPPUBSUB1] > W onStatus('NetStream.Publish.Start'). - server_session.go:477
+2026/02/21 01:18:20.980941 [22;36m INFO [0m[GROUP1] lifecycle new group. group=0x2a740256c008, appName=live, streamName=my_first_stream - group__.go:185
+2026/02/21 01:18:20.980941 [22;34mDEBUG [0m[GROUP1] [RTMPPUBSUB1] add rtmp pub session into group. - group__in.go:59
+2026/02/21 01:18:20.996083 [22;34mDEBUG [0m[GROUP1] metadata. err=<nil>, len=8, value=duration: 0
+width: 1280
+height: 720
+videodatarate: 0
+framerate: 30
+videocodecid: 7
+encoder: Lavf62.9.101
+filesize: 0
+ - group__core_streaming.go:190
+2026/02/21 01:18:20.996083 [22;34mDEBUG [0m[GROUP1] cache rtmp metadata. size:211 - gop_cache.go:93
+2026/02/21 01:18:20.996083 [22;34mDEBUG [0m[GROUP1] cache rtmp video seq header. size:64 - gop_cache.go:115
+2026/02/21 01:18:20.996610 [22;34mDEBUG [0msps={ProfileIdc:100 ConstraintSet0Flag:0 ConstraintSet1Flag:0 ConstraintSet2Flag:0 LevelIdc:31 SpsId:0 ChromaFormatIdc:1 ResidualColorTransformFlag:0 BitDepthLuma:8 BitDepthChroma:8 TransFormBypass:0 Log2MaxFrameNumMinus4:0 PicOrderCntType:0 Log2MaxPicOrderCntLsb:6 NumRefFrames:4 GapsInFrameNumValueAllowedFlag:0 PicWidthInMbsMinusOne:79 PicHeightInMapUnitsMinusOne:44 FrameMbsOnlyFlag:1 MbAdaptiveFrameFieldFlag:0 Direct8X8InferenceFlag:1 FrameCroppingFlag:0 FrameCropLeftOffset:0 FrameCropRightOffset:0 FrameCropTopOffset:0 FrameCropBottomOffset:0 SarNum:1 SarDen:1} - beta.go:41
+2026/02/21 01:18:21.081481 [22;36m INFO [0maccept a rtmp connection. remoteAddr=[::1]:60243 - server.go:95
+2026/02/21 01:18:21.081481 [22;34mDEBUG [0m[NAZACONN2] lifecycle new connection. net.Conn=0x2a7402428018, naza.Connection=0x2a74025800b0 - connection.go:193
+2026/02/21 01:18:21.081481 [22;36m INFO [0m[RTMPPUBSUB2] lifecycle new rtmp ServerSession. session=0x2a74023c0340, remote addr=[::1]:60243 - server_session.go:113
+2026/02/21 01:18:21.081990 [22;34mDEBUG [0mhandshake complex mode. - handshake.go:248
+2026/02/21 01:18:21.081990 [22;36m INFO [0m[RTMPPUBSUB2] < R Handshake C0+C1. - server_session.go:197
+2026/02/21 01:18:21.081990 [22;36m INFO [0m[RTMPPUBSUB2] > W Handshake S0+S1+S2. - server_session.go:199
+2026/02/21 01:18:21.081990 [22;36m INFO [0m[RTMPPUBSUB2] < R Handshake C2. - server_session.go:207
+2026/02/21 01:18:21.082525 [22;36m INFO [0m[RTMPPUBSUB2] < R connect('live'). tcUrl=rtmp://:1935/live - server_session.go:413
+2026/02/21 01:18:21.082525 [22;36m INFO [0m[RTMPPUBSUB2] > W Window Acknowledgement Size 5000000. - server_session.go:417
+2026/02/21 01:18:21.082525 [22;36m INFO [0m[RTMPPUBSUB2] > W Set Peer Bandwidth. - server_session.go:422
+2026/02/21 01:18:21.083052 [22;36m INFO [0m[RTMPPUBSUB2] > W SetChunkSize 4096. - server_session.go:427
+2026/02/21 01:18:21.083052 [22;36m INFO [0m[RTMPPUBSUB2] > W _result('NetConnection.Connect.Success'). - server_session.go:432
+2026/02/21 01:18:21.083052 [22;36m INFO [0m[RTMPPUBSUB2] < R Window Acknowledgement Size: 5000000 - server_session.go:262
+2026/02/21 01:18:21.083052 [22;36m INFO [0m[RTMPPUBSUB2] < R createStream(). - server_session.go:444
+2026/02/21 01:18:21.083578 [22;36m INFO [0m[RTMPPUBSUB2] > W _result(). - server_session.go:445
+2026/02/21 01:18:21.083578 [22;34mDEBUG [0m[RTMPPUBSUB2] read command message, ignore it. cmd=getStreamLength, header={Csid:8 MsgLen:46 MsgTypeId:20 MsgStreamId:0 TimestampAbs:0}, b=len(core)=4096, rpos=27, wpos=46, hex=00000000  05 02 00 0f 6d 79 5f 66  69 72 73 74 5f 73 74 72  |....my_first_str|
+00000010  65 61 6d                                          |eam|
+ - server_session.go:366
+2026/02/21 01:18:21.084103 [22;36m INFO [0m[RTMPPUBSUB2] < R play('my_first_stream'). - server_session.go:509
+2026/02/21 01:18:21.084103 [22;36m INFO [0m[RTMPPUBSUB2] > W onStatus('NetStream.Play.Start'). - server_session.go:519
+2026/02/21 01:18:21.084103 [22;34mDEBUG [0m[GROUP1] [RTMPPUBSUB2] add SubSession into group. - group__out_sub.go:20
+2026/02/21 01:18:22.356969 [22;34mDEBUG [0m[GROUP1] [RTMPPUBSUB2] write metadata - group__core_streaming.go:253
+2026/02/21 01:18:22.356969 [22;34mDEBUG [0m[GROUP1] [RTMPPUBSUB2] write vsh - group__core_streaming.go:257
+2026/02/21 01:21:16.160447 [22;36m INFO [0m[RTMPPUBSUB2] < R Acknowledgement. ignore. sequence number=2500183. - server_session.go:272
+2026/02/21 01:22:26.974451 [22;36m INFO [0maccept a rtmp connection. remoteAddr=[::1]:58488 - server.go:95
+2026/02/21 01:22:26.974451 [22;34mDEBUG [0m[NAZACONN3] lifecycle new connection. net.Conn=0x2a740251e090, naza.Connection=0x2a7402580160 - connection.go:193
+2026/02/21 01:22:26.974960 [22;36m INFO [0m[RTMPPUBSUB3] lifecycle new rtmp ServerSession. session=0x2a74023c04e0, remote addr=[::1]:58488 - server_session.go:113
+2026/02/21 01:22:26.974960 [22;34mDEBUG [0mhandshake complex mode. - handshake.go:248
+2026/02/21 01:22:26.974960 [22;36m INFO [0m[RTMPPUBSUB3] < R Handshake C0+C1. - server_session.go:197
+2026/02/21 01:22:26.974960 [22;36m INFO [0m[RTMPPUBSUB3] > W Handshake S0+S1+S2. - server_session.go:199
+2026/02/21 01:22:26.975487 [22;36m INFO [0m[RTMPPUBSUB3] < R Handshake C2. - server_session.go:207
+2026/02/21 01:22:26.975487 [22;36m INFO [0m[RTMPPUBSUB3] < R connect('live'). tcUrl=rtmp://localhost:1935/live - server_session.go:413
+2026/02/21 01:22:26.976010 [22;36m INFO [0m[RTMPPUBSUB3] > W Window Acknowledgement Size 5000000. - server_session.go:417
+2026/02/21 01:22:26.976010 [22;36m INFO [0m[RTMPPUBSUB3] > W Set Peer Bandwidth. - server_session.go:422
+2026/02/21 01:22:26.976010 [22;36m INFO [0m[RTMPPUBSUB3] > W SetChunkSize 4096. - server_session.go:427
+2026/02/21 01:22:26.976010 [22;36m INFO [0m[RTMPPUBSUB3] > W _result('NetConnection.Connect.Success'). - server_session.go:432
+2026/02/21 01:22:26.976541 [22;34mDEBUG [0m[RTMPPUBSUB3] read command message, ignore it. cmd=releaseStream, header={Csid:3 MsgLen:45 MsgTypeId:20 MsgStreamId:0 TimestampAbs:0}, b=len(core)=128, rpos=25, wpos=45, hex=00000000  05 02 00 10 6d 79 5f 73  65 63 6f 6e 64 5f 73 74  |....my_second_st|
+00000010  72 65 61 6d                                       |ream|
+ - server_session.go:366
+2026/02/21 01:22:26.977074 [22;34mDEBUG [0m[RTMPPUBSUB3] read command message, ignore it. cmd=FCPublish, header={Csid:3 MsgLen:41 MsgTypeId:20 MsgStreamId:0 TimestampAbs:0}, b=len(core)=128, rpos=21, wpos=41, hex=00000000  05 02 00 10 6d 79 5f 73  65 63 6f 6e 64 5f 73 74  |....my_second_st|
+00000010  72 65 61 6d                                       |ream|
+ - server_session.go:366
+2026/02/21 01:22:26.977074 [22;36m INFO [0m[RTMPPUBSUB3] < R createStream(). - server_session.go:444
+2026/02/21 01:22:26.977074 [22;36m INFO [0m[RTMPPUBSUB3] > W _result(). - server_session.go:445
+2026/02/21 01:22:26.977610 [22;34mDEBUG [0m[RTMPPUBSUB3] pubType=live - server_session.go:474
+2026/02/21 01:22:26.977610 [22;36m INFO [0m[RTMPPUBSUB3] < R publish('my_second_stream') - server_session.go:475
+2026/02/21 01:22:26.977610 [22;36m INFO [0m[RTMPPUBSUB3] > W onStatus('NetStream.Publish.Start'). - server_session.go:477
+2026/02/21 01:22:26.978701 [22;36m INFO [0m[GROUP2] lifecycle new group. group=0x2a740256c388, appName=live, streamName=my_second_stream - group__.go:185
+2026/02/21 01:22:26.979217 [22;34mDEBUG [0m[GROUP2] [RTMPPUBSUB3] add rtmp pub session into group. - group__in.go:59
+2026/02/21 01:22:26.999321 [22;34mDEBUG [0m[GROUP2] metadata. err=<nil>, len=8, value=duration: 0
+width: 1280
+height: 720
+videodatarate: 0
+framerate: 30
+videocodecid: 7
+encoder: Lavf62.9.101
+filesize: 0
+ - group__core_streaming.go:190
+2026/02/21 01:22:26.999858 [22;34mDEBUG [0m[GROUP2] cache rtmp metadata. size:211 - gop_cache.go:93
+2026/02/21 01:22:26.999858 [22;34mDEBUG [0m[GROUP2] cache rtmp video seq header. size:64 - gop_cache.go:115
+2026/02/21 01:22:26.999858 [22;34mDEBUG [0msps={ProfileIdc:100 ConstraintSet0Flag:0 ConstraintSet1Flag:0 ConstraintSet2Flag:0 LevelIdc:31 SpsId:0 ChromaFormatIdc:1 ResidualColorTransformFlag:0 BitDepthLuma:8 BitDepthChroma:8 TransFormBypass:0 Log2MaxFrameNumMinus4:0 PicOrderCntType:0 Log2MaxPicOrderCntLsb:6 NumRefFrames:4 GapsInFrameNumValueAllowedFlag:0 PicWidthInMbsMinusOne:79 PicHeightInMapUnitsMinusOne:44 FrameMbsOnlyFlag:1 MbAdaptiveFrameFieldFlag:0 Direct8X8InferenceFlag:1 FrameCroppingFlag:0 FrameCropLeftOffset:0 FrameCropRightOffset:0 FrameCropTopOffset:0 FrameCropBottomOffset:0 SarNum:1 SarDen:1} - beta.go:41
+2026/02/21 01:22:27.084293 [22;36m INFO [0maccept a rtmp connection. remoteAddr=[::1]:58490 - server.go:95
+2026/02/21 01:22:27.084293 [22;34mDEBUG [0m[NAZACONN4] lifecycle new connection. net.Conn=0x2a7402382050, naza.Connection=0x2a74025802c0 - connection.go:193
+2026/02/21 01:22:27.084293 [22;36m INFO [0m[RTMPPUBSUB4] lifecycle new rtmp ServerSession. session=0x2a74025201a0, remote addr=[::1]:58490 - server_session.go:113
+2026/02/21 01:22:27.084293 [22;34mDEBUG [0mhandshake complex mode. - handshake.go:248
+2026/02/21 01:22:27.084801 [22;36m INFO [0m[RTMPPUBSUB4] < R Handshake C0+C1. - server_session.go:197
+2026/02/21 01:22:27.084801 [22;36m INFO [0m[RTMPPUBSUB4] > W Handshake S0+S1+S2. - server_session.go:199
+2026/02/21 01:22:27.084801 [22;36m INFO [0m[RTMPPUBSUB4] < R Handshake C2. - server_session.go:207
+2026/02/21 01:22:27.084801 [22;36m INFO [0m[RTMPPUBSUB4] < R connect('live'). tcUrl=rtmp://:1935/live - server_session.go:413
+2026/02/21 01:22:27.085328 [22;36m INFO [0m[RTMPPUBSUB4] > W Window Acknowledgement Size 5000000. - server_session.go:417
+2026/02/21 01:22:27.085328 [22;36m INFO [0m[RTMPPUBSUB4] > W Set Peer Bandwidth. - server_session.go:422
+2026/02/21 01:22:27.085328 [22;36m INFO [0m[RTMPPUBSUB4] > W SetChunkSize 4096. - server_session.go:427
+2026/02/21 01:22:27.085328 [22;36m INFO [0m[RTMPPUBSUB4] > W _result('NetConnection.Connect.Success'). - server_session.go:432
+2026/02/21 01:22:27.085852 [22;36m INFO [0m[RTMPPUBSUB4] < R Window Acknowledgement Size: 5000000 - server_session.go:262
+2026/02/21 01:22:27.085852 [22;36m INFO [0m[RTMPPUBSUB4] < R createStream(). - server_session.go:444
+2026/02/21 01:22:27.085852 [22;36m INFO [0m[RTMPPUBSUB4] > W _result(). - server_session.go:445
+2026/02/21 01:22:27.085852 [22;34mDEBUG [0m[RTMPPUBSUB4] read command message, ignore it. cmd=getStreamLength, header={Csid:8 MsgLen:47 MsgTypeId:20 MsgStreamId:0 TimestampAbs:0}, b=len(core)=4096, rpos=27, wpos=47, hex=00000000  05 02 00 10 6d 79 5f 73  65 63 6f 6e 64 5f 73 74  |....my_second_st|
+00000010  72 65 61 6d                                       |ream|
+ - server_session.go:366
+2026/02/21 01:22:27.085852 [22;36m INFO [0m[RTMPPUBSUB4] < R play('my_second_stream'). - server_session.go:509
+2026/02/21 01:22:27.086401 [22;36m INFO [0m[RTMPPUBSUB4] > W onStatus('NetStream.Play.Start'). - server_session.go:519
+2026/02/21 01:22:27.086401 [22;34mDEBUG [0m[GROUP2] [RTMPPUBSUB4] add SubSession into group. - group__out_sub.go:20
+2026/02/21 01:22:28.357212 [22;34mDEBUG [0m[GROUP2] [RTMPPUBSUB4] write metadata - group__core_streaming.go:253
+2026/02/21 01:22:28.357212 [22;34mDEBUG [0m[GROUP2] [RTMPPUBSUB4] write vsh - group__core_streaming.go:257
+2026/02/21 01:24:09.683863 [22;36m INFO [0m[RTMPPUBSUB2] < R Acknowledgement. ignore. sequence number=5000211. - server_session.go:272
